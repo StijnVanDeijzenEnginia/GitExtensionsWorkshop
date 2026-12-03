@@ -1,1 +1,4 @@
-welkom bij de workshop tweede branch
+git voor volgende keer:
+- reflog
+- stashes
+- worktrees?
